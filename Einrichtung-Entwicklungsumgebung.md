@@ -45,3 +45,9 @@ Die Parameter müssen entsprechend der Laufzeitumgebung angepasst werden!
         secret: ThisTokenIsNotSoSecretChangeIt
 
 *Sollte die parameters.yml nicht vorhanden sein, ist eine Beispieldatei unter ``app/config/parameters.yml.dist`` abgelegt.*
+
+##### Datenbankschema aktualisieren
+
+    php app/console doctrine:schema:update --force
+
+übernimmt das Datenbankschema, wenn Datenbankverbindung erfolgreich hergestellt werden konnte.
