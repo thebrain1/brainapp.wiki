@@ -51,3 +51,11 @@ Die Parameter müssen entsprechend der Laufzeitumgebung angepasst werden!
     php app/console doctrine:schema:update --force
 
 übernimmt das Datenbankschema, wenn Datenbankverbindung erfolgreich hergestellt werden konnte.
+
+### Webanwendung testen
+
+Die Anwendung ist über die URL ``http://localhost/brainapp/web/app_dev.php/`` (Entwicklungsumgebung) bzw ``http://localhost/brainapp/web/`` (Produktivumgebung) erreichbar.
+
+### Aktualisierung ``prod-env`` (Produktivumgebung)
+
+Mit Hilfe des Scripts ``refresh_prod_env.sh`` wird die Produktivumgebung aktualisiert.
