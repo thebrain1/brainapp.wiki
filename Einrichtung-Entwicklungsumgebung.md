@@ -54,8 +54,12 @@ Die Parameter müssen entsprechend der Laufzeitumgebung angepasst werden!
 
 ### Webanwendung testen
 
+    php app/check.php
+
 Die Anwendung ist über die URL ``http://localhost/brainapp/web/app_dev.php/`` (Entwicklungsumgebung) bzw ``http://localhost/brainapp/web/`` (Produktivumgebung) erreichbar.
 
 ### Aktualisierung ``prod-env`` (Produktivumgebung)
 
 Mit Hilfe des Scripts ``refresh_prod_env.sh`` wird die Produktivumgebung aktualisiert.
+
+### Einrichtung IDE (am Beispiel von Eclipse Mars)
