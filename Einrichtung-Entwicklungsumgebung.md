@@ -60,7 +60,7 @@ Um diesen Prozess zu vereinfachen, wurden zwei refresh-skripte angelegt *(je ein
 
 Für weiter Infos zu den verschiedenen Laufzeitumgebungen sei auf die [offizielle Dokumentation](http://symfony.com/doc/current/book/configuration.html#environments) verwiesen.
 
-Mit Hilfe der Scripte ``refresh_dev_env.sh``(Linux) bzw. ``refresh_dev_env.bat`` (Windows) wird die **Entwicklungsumgebung **aktualisiert. 
+Mit Hilfe der Scripte ``refresh_dev_env.sh``(Linux) bzw. ``refresh_dev_env.bat`` (Windows) wird die **Entwicklungsumgebung** aktualisiert. 
 ``refresh_prod_env.sh``(Linux) bzw- ``refresh_prod_env.bat`` (Windows) aktualisieren die **Produktivumgebung**.
 
 #### Anwendung testen
